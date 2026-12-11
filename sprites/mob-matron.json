@@ -1,0 +1,252 @@
+{
+  "frames": [
+    {
+      "filename": "0",
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 167
+    },
+    {
+      "filename": "1",
+      "frame": {
+        "x": 218,
+        "y": 3,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 166
+    },
+    {
+      "filename": "2",
+      "frame": {
+        "x": 433,
+        "y": 3,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 167
+    },
+    {
+      "filename": "3",
+      "frame": {
+        "x": 3,
+        "y": 165,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 167
+    },
+    {
+      "filename": "4",
+      "frame": {
+        "x": 218,
+        "y": 165,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 67
+    },
+    {
+      "filename": "5",
+      "frame": {
+        "x": 433,
+        "y": 165,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 83
+    },
+    {
+      "filename": "6",
+      "frame": {
+        "x": 3,
+        "y": 327,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 100
+    },
+    {
+      "filename": "7",
+      "frame": {
+        "x": 218,
+        "y": 327,
+        "w": 211,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 158
+      },
+      "duration": 133
+    }
+  ],
+  "meta": {
+    "app": "agent-sprite-forge export_engine.py",
+    "version": "0.7.0",
+    "image": "mob-matron.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 647,
+      "h": 488
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "mob-matron:run",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#000000ff",
+        "data": "{\"events\":[{\"name\":\"step_r\",\"frame\":0,\"at_ms\":0}]}"
+      },
+      {
+        "name": "mob-matron:death",
+        "from": 4,
+        "to": 7,
+        "direction": "forward",
+        "color": "#000000ff",
+        "repeat": "1"
+      }
+    ],
+    "layers": [
+      {
+        "name": "sprite",
+        "opacity": 255,
+        "blendMode": "normal"
+      }
+    ],
+    "slices": [
+      {
+        "name": "anchor",
+        "color": "#0000ffff",
+        "data": "{\"anchor_px\":[89.0,153.0]}",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 211,
+              "h": 158
+            },
+            "pivot": {
+              "x": 89,
+              "y": 153
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "animations": {
+    "mob-matron:run": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "mob-matron:death": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "frames": [
+    {
+      "filename": "0",
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 167
+    },
+    {
+      "filename": "1",
+      "frame": {
+        "x": 171,
+        "y": 3,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 166
+    },
+    {
+      "filename": "2",
+      "frame": {
+        "x": 339,
+        "y": 3,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 167
+    },
+    {
+      "filename": "3",
+      "frame": {
+        "x": 3,
+        "y": 116,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 167
+    },
+    {
+      "filename": "4",
+      "frame": {
+        "x": 171,
+        "y": 116,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 50
+    },
+    {
+      "filename": "5",
+      "frame": {
+        "x": 339,
+        "y": 116,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 67
+    },
+    {
+      "filename": "6",
+      "frame": {
+        "x": 3,
+        "y": 229,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 83
+    },
+    {
+      "filename": "7",
+      "frame": {
+        "x": 171,
+        "y": 229,
+        "w": 164,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 109
+      },
+      "duration": 100
+    }
+  ],
+  "meta": {
+    "app": "agent-sprite-forge export_engine.py",
+    "version": "0.7.0",
+    "image": "mob-bastion.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 506,
+      "h": 341
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "mob-bastion:run",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#000000ff",
+        "data": "{\"events\":[{\"name\":\"step_r\",\"frame\":0,\"at_ms\":0}]}"
+      },
+      {
+        "name": "mob-bastion:death",
+        "from": 4,
+        "to": 7,
+        "direction": "forward",
+        "color": "#000000ff",
+        "repeat": "1"
+      }
+    ],
+    "layers": [
+      {
+        "name": "sprite",
+        "opacity": 255,
+        "blendMode": "normal"
+      }
+    ],
+    "slices": [
+      {
+        "name": "anchor",
+        "color": "#0000ffff",
+        "data": "{\"anchor_px\":[75.0,106.0]}",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 164,
+              "h": 109
+            },
+            "pivot": {
+              "x": 75,
+              "y": 106
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "animations": {
+    "mob-bastion:run": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "mob-bastion:death": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

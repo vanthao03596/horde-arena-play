@@ -1,0 +1,252 @@
+{
+  "frames": [
+    {
+      "filename": "0",
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 150
+    },
+    {
+      "filename": "1",
+      "frame": {
+        "x": 296,
+        "y": 3,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 150
+    },
+    {
+      "filename": "2",
+      "frame": {
+        "x": 589,
+        "y": 3,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 150
+    },
+    {
+      "filename": "3",
+      "frame": {
+        "x": 3,
+        "y": 169,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 150
+    },
+    {
+      "filename": "4",
+      "frame": {
+        "x": 296,
+        "y": 169,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 67
+    },
+    {
+      "filename": "5",
+      "frame": {
+        "x": 589,
+        "y": 169,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 83
+    },
+    {
+      "filename": "6",
+      "frame": {
+        "x": 3,
+        "y": 335,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 100
+    },
+    {
+      "filename": "7",
+      "frame": {
+        "x": 296,
+        "y": 335,
+        "w": 289,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 162
+      },
+      "duration": 133
+    }
+  ],
+  "meta": {
+    "app": "agent-sprite-forge export_engine.py",
+    "version": "0.7.0",
+    "image": "mob-abyss.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 881,
+      "h": 500
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "mob-abyss:run",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#000000ff",
+        "data": "{\"events\":[{\"name\":\"step_r\",\"frame\":0,\"at_ms\":0}]}"
+      },
+      {
+        "name": "mob-abyss:death",
+        "from": 4,
+        "to": 7,
+        "direction": "forward",
+        "color": "#000000ff",
+        "repeat": "1"
+      }
+    ],
+    "layers": [
+      {
+        "name": "sprite",
+        "opacity": 255,
+        "blendMode": "normal"
+      }
+    ],
+    "slices": [
+      {
+        "name": "anchor",
+        "color": "#0000ffff",
+        "data": "{\"anchor_px\":[126.0,159.0]}",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 289,
+              "h": 162
+            },
+            "pivot": {
+              "x": 126,
+              "y": 159
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "animations": {
+    "mob-abyss:run": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "mob-abyss:death": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

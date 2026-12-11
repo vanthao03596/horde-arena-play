@@ -1,0 +1,252 @@
+{
+  "frames": [
+    {
+      "filename": "0",
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 167
+    },
+    {
+      "filename": "1",
+      "frame": {
+        "x": 156,
+        "y": 3,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 166
+    },
+    {
+      "filename": "2",
+      "frame": {
+        "x": 309,
+        "y": 3,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 167
+    },
+    {
+      "filename": "3",
+      "frame": {
+        "x": 3,
+        "y": 130,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 167
+    },
+    {
+      "filename": "4",
+      "frame": {
+        "x": 156,
+        "y": 130,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 50
+    },
+    {
+      "filename": "5",
+      "frame": {
+        "x": 309,
+        "y": 130,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 67
+    },
+    {
+      "filename": "6",
+      "frame": {
+        "x": 3,
+        "y": 257,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 83
+    },
+    {
+      "filename": "7",
+      "frame": {
+        "x": 156,
+        "y": 257,
+        "w": 149,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 123
+      },
+      "duration": 100
+    }
+  ],
+  "meta": {
+    "app": "agent-sprite-forge export_engine.py",
+    "version": "0.7.0",
+    "image": "mob-juggernaut.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 461,
+      "h": 383
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "mob-juggernaut:run",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#000000ff",
+        "data": "{\"events\":[{\"name\":\"step_r\",\"frame\":0,\"at_ms\":0}]}"
+      },
+      {
+        "name": "mob-juggernaut:death",
+        "from": 4,
+        "to": 7,
+        "direction": "forward",
+        "color": "#000000ff",
+        "repeat": "1"
+      }
+    ],
+    "layers": [
+      {
+        "name": "sprite",
+        "opacity": 255,
+        "blendMode": "normal"
+      }
+    ],
+    "slices": [
+      {
+        "name": "anchor",
+        "color": "#0000ffff",
+        "data": "{\"anchor_px\":[65.0,120.0]}",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 149,
+              "h": 123
+            },
+            "pivot": {
+              "x": 65,
+              "y": 120
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "animations": {
+    "mob-juggernaut:run": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "mob-juggernaut:death": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

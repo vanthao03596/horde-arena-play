@@ -1,0 +1,252 @@
+{
+  "frames": [
+    {
+      "filename": "0",
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 83
+    },
+    {
+      "filename": "1",
+      "frame": {
+        "x": 103,
+        "y": 3,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 84
+    },
+    {
+      "filename": "2",
+      "frame": {
+        "x": 203,
+        "y": 3,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 83
+    },
+    {
+      "filename": "3",
+      "frame": {
+        "x": 3,
+        "y": 81,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 83
+    },
+    {
+      "filename": "4",
+      "frame": {
+        "x": 103,
+        "y": 81,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 50
+    },
+    {
+      "filename": "5",
+      "frame": {
+        "x": 203,
+        "y": 81,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 50
+    },
+    {
+      "filename": "6",
+      "frame": {
+        "x": 3,
+        "y": 159,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 67
+    },
+    {
+      "filename": "7",
+      "frame": {
+        "x": 103,
+        "y": 159,
+        "w": 96,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 74
+      },
+      "duration": 83
+    }
+  ],
+  "meta": {
+    "app": "agent-sprite-forge export_engine.py",
+    "version": "0.7.0",
+    "image": "mob-swarmling.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 302,
+      "h": 236
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "mob-swarmling:run",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#000000ff",
+        "data": "{\"events\":[{\"name\":\"step_r\",\"frame\":0,\"at_ms\":0}]}"
+      },
+      {
+        "name": "mob-swarmling:death",
+        "from": 4,
+        "to": 7,
+        "direction": "forward",
+        "color": "#000000ff",
+        "repeat": "1"
+      }
+    ],
+    "layers": [
+      {
+        "name": "sprite",
+        "opacity": 255,
+        "blendMode": "normal"
+      }
+    ],
+    "slices": [
+      {
+        "name": "anchor",
+        "color": "#0000ffff",
+        "data": "{\"anchor_px\":[44.0,73.0]}",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 96,
+              "h": 74
+            },
+            "pivot": {
+              "x": 44,
+              "y": 73
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "animations": {
+    "mob-swarmling:run": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "mob-swarmling:death": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

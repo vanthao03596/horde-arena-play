@@ -1,0 +1,252 @@
+{
+  "frames": [
+    {
+      "filename": "0",
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 150
+    },
+    {
+      "filename": "1",
+      "frame": {
+        "x": 95,
+        "y": 3,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 150
+    },
+    {
+      "filename": "2",
+      "frame": {
+        "x": 187,
+        "y": 3,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 150
+    },
+    {
+      "filename": "3",
+      "frame": {
+        "x": 3,
+        "y": 75,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 150
+    },
+    {
+      "filename": "4",
+      "frame": {
+        "x": 95,
+        "y": 75,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 50
+    },
+    {
+      "filename": "5",
+      "frame": {
+        "x": 187,
+        "y": 75,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 67
+    },
+    {
+      "filename": "6",
+      "frame": {
+        "x": 3,
+        "y": 147,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 66
+    },
+    {
+      "filename": "7",
+      "frame": {
+        "x": 95,
+        "y": 147,
+        "w": 88,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 68
+      },
+      "duration": 84
+    }
+  ],
+  "meta": {
+    "app": "agent-sprite-forge export_engine.py",
+    "version": "0.7.0",
+    "image": "mob-shambler.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 278,
+      "h": 218
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "mob-shambler:run",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#000000ff",
+        "data": "{\"events\":[{\"name\":\"step_r\",\"frame\":0,\"at_ms\":0}]}"
+      },
+      {
+        "name": "mob-shambler:death",
+        "from": 4,
+        "to": 7,
+        "direction": "forward",
+        "color": "#000000ff",
+        "repeat": "1"
+      }
+    ],
+    "layers": [
+      {
+        "name": "sprite",
+        "opacity": 255,
+        "blendMode": "normal"
+      }
+    ],
+    "slices": [
+      {
+        "name": "anchor",
+        "color": "#0000ffff",
+        "data": "{\"anchor_px\":[37.0,67.0]}",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 88,
+              "h": 68
+            },
+            "pivot": {
+              "x": 37,
+              "y": 67
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "animations": {
+    "mob-shambler:run": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "mob-shambler:death": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}
